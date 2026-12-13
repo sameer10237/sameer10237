@@ -13,7 +13,7 @@ th visitor!
 ___
 #### ✅ About ME
 * I build AI agents, web applications and interactive 3D experiences.
-* Visit me on [LinkedIn](https://linkedin.com/in/sameer10237).
+* Visit me on [LinkedIn]([https://linkedin.com](https://www.linkedin.com/in/sameer-s-63567533a?utm_source=share_via&utm_content=profile&utm_medium=member_android)/in/sameer10237).
 * Languages: `TypeScript`, `JavaScript`, `Python`, `HTML`, `CSS`.
 * Frameworks: `React`, `Next.js`, `Three.js`, `Node.js`, `FastAPI`, `LangChain`.
 * I like practical software, community-focused tools and learning by building.
